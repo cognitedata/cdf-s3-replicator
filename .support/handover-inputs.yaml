@@ -1,0 +1,70 @@
+# Human-only inputs for docs/solution-design/sdd-data-foundation.md (cdf-handover).
+# Names and references only: never secret values. Empty = unanswered (renders as a gap line).
+# Note: this repo is an application (CDF -> S3 replicator), not a Toolkit project (no cdf.toml).
+
+layout:
+  cdf_toml: ""                 # n/a: no cdf.toml in this repo
+
+contributors:                  # { role: PM|SA|DE|DS, name, contact }
+  - role: DE
+    name: Vignesh M B
+    contact: ""
+
+solution:
+  customer: "Moderna"
+  location: ""
+  product_owner: ""
+  industry_vertical: ""
+  solution_type: "CDF <-> S3 Data Replicator"
+
+acceptance_criteria: []        # { id, requirement, criterion, verify }
+
+access:
+  oidc_admin_group: ""
+
+support:
+  hypercare_start: ""
+  hypercare_end: ""
+  hypercare_contact: ""
+  access_request: ""
+  severity_response: []
+
+escalation:
+  issue_tracker: ""
+  customer_contact: ""
+  partner_contacts: []
+
+production:
+  config: ""                   # no Toolkit config in this repo
+  project: ""                  # CDF project of the production deployment: SA to confirm
+
+rollback:
+  abort_owner: ""
+
+backfill:
+  order: []
+
+change_control:
+  change_authority_customer: ""
+  change_authority_cognite: ""
+  prod_deploy_who: ""
+
+links:
+  architecture_diagram: ""
+  data_quality: ""             # DE answered "Skip / don't know" on 2026-12-28
+  logging: ""
+  monitoring: ""
+  user_analytics: ""
+  metrics: ""
+
+secrets: []                    # { name, location, owner, expires }
+
+components_external: []        # { name, owner, notes }
+
+decommissioning:
+  plan: ""
+  data_retention: ""
+
+test_evidence: {}
+verified: {}
+waived: {}
